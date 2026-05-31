@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/kala-vihaan/"
+title = "Kala Vihaan & Associates"
+version = "1.0.0"
+id = "artifacts/kala-vihaan"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/kala-vihaan/" ]
+localPort = 25608
+
+[services.development]
+run = "pnpm --filter @workspace/kala-vihaan run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/kala-vihaan", "run", "build" ]
+publicDir = "artifacts/kala-vihaan/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25608"
+BASE_PATH = "/kala-vihaan/"
