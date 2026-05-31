@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "4XmgXX1a2urUzppZL-3I0"
+uri = "file://attached_assets/generated_images/luxury_interior_design_studio_bc2e.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "3DgZaJHOL2VdJhB1sbu3C"
+uri = "file://attached_assets/generated_images/architectural_3d_rendering_visualization_e89f.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "R-0BZNWTbLACHDm0BWns-"
+uri = "file://attached_assets/generated_images/elegant_modern_bedroom_interior_e7e2.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "sdrNTlPTPgZd89IdymQn6"
+uri = "file://attached_assets/generated_images/premium_office_interior_design_629b.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "l_OXsDfMyCf5xrw8b4phW"
+uri = "file://attached_assets/generated_images/lush_indian_garden_landscape_537e.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "Rm9yg98054P6Oqii-7wMa"
+uri = "file://attached_assets/generated_images/perfectly_planned_open_plan_e6bb.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "hI5fM0A-jPgDHFL84aJwz"
+uri = "file://attached_assets/generated_images/high_end_home_renovation_f7db.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "A1jebzvpvskPhfvR_6pjN"
+uri = "file://attached_assets/generated_images/luxury_interior_design_grand_4514.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "qtqrAw6FfNHlFAYmu3fMg"
+uri = "file://attached_assets/generated_images/interior_design_studio_at_9602.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "Llx5ymQK6QHosnn9f4PGg"
+uri = "file://attached_assets/generated_images/serene_minimalist_indian_living_f3e7.png"
+type = "image"
+title = "generated_image"
